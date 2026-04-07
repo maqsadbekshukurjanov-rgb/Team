@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background-color: blueviolet;
+}
+.hero_title{
+    color: white;
+}
+
+.hero__text-box{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: white important!;
+    gap: 40px;
+
+}
+
+.hero_icon{
+    color: white;
+    font-size: 20px;
+}
